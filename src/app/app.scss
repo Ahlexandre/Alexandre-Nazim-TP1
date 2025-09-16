@@ -1,0 +1,28 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orange {
+  background-color: #f25022;
+}
+
+.green  {
+  background-color: #7fba00;
+}
+
+.blue   {
+  background-color: #00a4ef;
+}
+
+.yellow {
+  background-color: #ffb900;
+}
